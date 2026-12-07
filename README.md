@@ -53,8 +53,8 @@ Seaborn
 Jupyter Notebook
 VS Code
 
-Co- Authors
-Kremena Brezoeva
-Athina Lamboglou
-Viky Aggeli
+Co- Authors:
+Kremena Brezoeva,
+Athina Lamboglou,
+Viky Aggeli,
 Dimitra Cheloni

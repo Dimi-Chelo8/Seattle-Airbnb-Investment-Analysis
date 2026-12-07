@@ -10,11 +10,11 @@ The analysis uses Airbnb listing data for Seattle obtained from Kaggle.
 
 Analysis Performed
 
-Data Cleaning
-Exploratory Data Analysis (EDA)
-Neighborhood Comparison
-Price Analysis
-Quality and Quantity Review Score Analysis
+Data Cleaning,
+Exploratory Data Analysis (EDA),
+Neighborhood Comparison,
+Price Analysis,
+Quality and Quantity Review Score Analysis,
 Luxury Property Characteristics Analysis
 
 Key Findings
@@ -43,14 +43,14 @@ The proposed strategy should focus on comfort, accessibility and high-quality ho
 competitive advantage.
 
 
-Technologies Used
+Technologies Used : 
 
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Jupyter Notebook
+Python, 
+Pandas,
+NumPy,
+Matplotlib,
+Seaborn,
+Jupyter Notebook,
 VS Code
 
 Co- Authors:

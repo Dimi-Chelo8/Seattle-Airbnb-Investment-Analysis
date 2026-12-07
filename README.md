@@ -1,5 +1,6 @@
 # Seattle-Airbnb-Investment-Analysis
-Data analysis project for identifying luxury Airbnb investment opportunities in Seattle.
+Data analysis project for identifying Airbnb investment opportunities in Seattle.
+
 Business Objective
 
 The objective of this project is to identify the most attractive Seattle neighborhoods for Airbnb real estate investment based on pricing, region, ratings and luxury property characteristics.
